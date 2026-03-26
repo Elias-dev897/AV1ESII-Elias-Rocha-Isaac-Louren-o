@@ -1,0 +1,15 @@
+{
+  "name": "av1esii-seunome",
+  "version": "1.0.0",
+  "description": "Avaliacao 1 - Engenharia de Software II",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
